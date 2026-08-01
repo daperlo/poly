@@ -1,0 +1,255 @@
+PD polynomialization version: 2026-08-02-worklist-exp-products
+
+========================================================================
+RUNNING biocham_exp_A
+SOURCE: BIOCHAM manual, command polynomialize_ode, example A' = exp(A).
+URL: https://contraintes.inria.fr/biocham/doc/index.html
+INPUT:
+  x' = e^x
+SOURCE EXPECTED / NOTE:
+  B = exp(A)
+  A' = B
+  B' = B^2
+INTRODUCED:
+  count = 1
+  w_0 = e^x
+OUTPUT:
+  x' = w_0
+  w_0' = w_0^2
+
+========================================================================
+RUNNING qbee_exp_double
+SOURCE: QBee polynomialization documentation example.
+URL: https://qbee.readthedocs.io/en/latest/polynomialization.html
+INPUT:
+  x' = e^(2*x) + e^x
+SOURCE EXPECTED / NOTE:
+  w_0 = exp(x)
+  x' = w_0^2 + w_0
+  w_0' = w_0*(w_0^2 + w_0)
+INTRODUCED:
+  count = 1
+  w_0 = e^x
+OUTPUT:
+  x' = w_0^2 + w_0
+  w_0' = w_0^3 + w_0^2
+
+========================================================================
+RUNNING qbee_sin_input
+SOURCE: QBee polynomialization documentation, x' = x*sin(a*x)+u.
+URL: https://qbee.readthedocs.io/en/latest/polynomialization.html
+INPUT:
+  x' = x*sin(a*x) + u
+SOURCE EXPECTED / NOTE:
+  w_0 = sin(a*x)
+  w_1 = cos(a*x)
+  x' = u + w_0*x
+  w_0' = a*w_1*(u + w_0*x)
+  w_1' = -a*w_0*(u + w_0*x)
+INTRODUCED:
+  count = 2
+  w_0 = cos(a*x)
+  w_1 = sin(a*x)
+OUTPUT:
+  x' = w_1*x + u
+  w_0' = -a*w_1^2*x - a*u*w_1
+  w_1' = a*w_0*w_1*x + a*u*w_0
+
+========================================================================
+RUNNING qbee_laurent_sin_inverse
+SOURCE: QBee polynomialization and Laurent monomials example.
+URL: https://qbee.readthedocs.io/en/latest/polynomialization.html
+INPUT:
+  x' = sin(1/x)
+SOURCE EXPECTED / NOTE:
+  w_0 = sin(1/x)
+  w_1 = cos(1/x)
+  x' = w_0
+  w_0' = -w_0*w_1/x^2
+  w_1' = w_0^2/x^2
+INTRODUCED:
+  count = 2
+  w_0 = cos(1/x)
+  w_1 = sin(1/x)
+OUTPUT:
+  x' = w_1
+  w_0' = w_1^2/x^2
+  w_1' = -w_0*w_1/x^2
+
+========================================================================
+RUNNING qbee_combustion_A1
+SOURCE: QBee README, A1 combustion system from Swischuk et al. 2020.
+URL: https://qbee.readthedocs.io/en/latest/
+INPUT:
+  c1' = -A*c1^(1/5)*c2^(13/10)*e^(-Ea/(Ru*T))
+  c2' = -2*A*c1^(1/5)*c2^(13/10)*e^(-Ea/(Ru*T))
+  c3' = A*c1^(1/5)*c2^(13/10)*e^(-Ea/(Ru*T))
+  c4' = 2*A*c1^(1/5)*c2^(13/10)*e^(-Ea/(Ru*T))
+SOURCE EXPECTED / NOTE:
+  QBee publishes a full polynomialized/quadratized result for this system.
+  This runner checks that PD can polynomialize the same real benchmark.
+INTRODUCED:
+  count = 7
+  w_0 = c1^(1/5)
+  w_1 = c2^(13/10)
+  w_2 = e^(-Ea/(Ru*T))
+  w_3 = c2^(8/5)
+  w_4 = c2^(3/5)
+  w_5 = c2^(-2/5)
+  w_6 = c2^(-7/5)
+OUTPUT:
+  c1' = -A*w_0*w_1*w_2
+  c2' = -2*A*w_0*w_1*w_2
+  c3' = A*w_0*w_1*w_2
+  c4' = 2*A*w_0*w_1*w_2
+  w_0' = -1/5*A*w_1*w_2/w_0^3
+  w_1' = -13/5*A*w_0*w_2*w_3
+  w_2' = Ea*T_dot*w_2/(Ru*T^2)
+  w_3' = -16/5*A*w_0*w_1*w_2*w_4
+  w_4' = -6/5*A*w_0*w_1*w_2*w_5
+  w_5' = 4/5*A*w_0*w_1*w_2*w_6
+  w_6' = 14/5*A*w_0*w_1*w_2/w_4^4
+
+========================================================================
+RUNNING michaelis_menten_rate
+SOURCE: Classical Michaelis-Menten rational rate V*S/(K+S).
+URL: https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics
+INPUT:
+  S' = -S*V/(K + S)
+  P' = S*V/(K + S)
+SOURCE EXPECTED / NOTE:
+  No fixed polynomialized output in source; this is a real rational-rate load test.
+INTRODUCED:
+  count = 1
+  w_0 = 1/(K + S)
+OUTPUT:
+  S' = -S*V*w_0
+  P' = S*V*w_0
+  w_0' = S*V*w_0^3
+
+========================================================================
+RUNNING hill_activation
+SOURCE: Hill equation / Hill function with exponent n.
+URL: https://en.wikipedia.org/wiki/Hill_equation_(biochemistry)
+INPUT:
+  x' = -beta*x + alpha*x^n/(K^n + x^n)
+SOURCE EXPECTED / NOTE:
+  No fixed polynomialized output in source; this is a Hill-function load test.
+INTRODUCED:
+  count = 3
+  w_0 = x^n
+  w_1 = 1/(K^n + x^n)
+  w_2 = 1/x
+OUTPUT:
+  x' = alpha*w_0*w_1 - beta*x
+  w_0' = alpha*n*w_0^2*w_1*w_2 - beta*n*w_0
+  w_1' = -alpha*n*w_0^2*w_1^3*w_2 + beta*n*w_0*w_1^2
+  w_2' = -alpha*w_0*w_1*w_2^2 + beta*w_2^2*x
+
+========================================================================
+RUNNING holling_type_II_predator_prey
+SOURCE: Holling type II functional response in predator-prey models.
+URL: https://en.wikipedia.org/wiki/Functional_response
+INPUT:
+  x' = alpha*x - beta*x*y/(K + x)
+  y' = -gamma*y + delta*x*y/(K + x)
+SOURCE EXPECTED / NOTE:
+  No fixed polynomialized output in source; this is a rational ecological model.
+INTRODUCED:
+  count = 1
+  w_0 = 1/(K + x)
+OUTPUT:
+  x' = -beta*w_0*x*y + alpha*x
+  y' = delta*w_0*x*y - gamma*y
+  w_0' = beta*w_0^3*x*y - alpha*w_0^2*x
+
+========================================================================
+RUNNING repressilator_hill
+SOURCE: Elowitz-Leibler repressilator model structure with Hill repression.
+URL: https://en.wikipedia.org/wiki/Repressilator
+INPUT:
+  m1' = -m1 + alpha/(p3^n + 1)
+  m2' = -m2 + alpha/(p1^n + 1)
+  m3' = -m3 + alpha/(p2^n + 1)
+  p1' = beta*(m1 - p1)
+  p2' = beta*(m2 - p2)
+  p3' = beta*(m3 - p3)
+SOURCE EXPECTED / NOTE:
+  No fixed polynomialized output in source; this is a larger genetic oscillator test.
+INTRODUCED:
+  count = 9
+  w_0 = p3^n
+  w_1 = 1/(p3^n + 1)
+  w_2 = p1^n
+  w_3 = 1/(p1^n + 1)
+  w_4 = p2^n
+  w_5 = 1/(p2^n + 1)
+  w_6 = 1/p3
+  w_7 = 1/p1
+  w_8 = 1/p2
+OUTPUT:
+  m1' = alpha*w_1 - m1
+  m2' = alpha*w_3 - m2
+  m3' = alpha*w_5 - m3
+  p1' = beta*m1 - beta*p1
+  p2' = beta*m2 - beta*p2
+  p3' = beta*m3 - beta*p3
+  w_0' = beta*m3*n*w_0*w_6 - beta*n*w_0
+  w_1' = -beta*m3*n*w_0*w_1^2*w_6 + beta*n*w_0*w_1^2
+  w_2' = beta*m1*n*w_2*w_7 - beta*n*w_2
+  w_3' = -beta*m1*n*w_2*w_3^2*w_7 + beta*n*w_2*w_3^2
+  w_4' = beta*m2*n*w_4*w_8 - beta*n*w_4
+  w_5' = -beta*m2*n*w_4*w_5^2*w_8 + beta*n*w_4*w_5^2
+  w_6' = -beta*m3*w_6^2 + beta*p3*w_6^2
+  w_7' = -beta*m1*w_7^2 + beta*p1*w_7^2
+  w_8' = -beta*m2*w_8^2 + beta*p2*w_8^2
+
+========================================================================
+RUNNING goodwin_hill_oscillator
+SOURCE: Goodwin oscillator with Hill feedback.
+URL: https://en.wikipedia.org/wiki/Goodwin_model_(biology)
+INPUT:
+  x' = -beta*x + alpha/(z^n + 1)
+  y' = gamma*x - beta*y
+  z' = gamma*y - beta*z
+SOURCE EXPECTED / NOTE:
+  No fixed polynomialized output in source; this is a nonlinear feedback load test.
+INTRODUCED:
+  count = 3
+  w_0 = z^n
+  w_1 = 1/(z^n + 1)
+  w_2 = 1/z
+OUTPUT:
+  x' = alpha*w_1 - beta*x
+  y' = gamma*x - beta*y
+  z' = gamma*y - beta*z
+  w_0' = gamma*n*w_0*w_2*y - beta*n*w_0
+  w_1' = -gamma*n*w_0*w_1^2*w_2*y + beta*n*w_0*w_1^2
+  w_2' = -gamma*w_2^2*y + beta*w_2^2*z
+
+========================================================================
+RUNNING arrhenius_power_chain
+SOURCE: Arrhenius factor exp(-Ea/(Ru*T)) combined with power-law terms.
+URL: https://en.wikipedia.org/wiki/Arrhenius_equation
+INPUT:
+  x' = -A*sqrt(x)*y^(3/2)*e^(-Ea/(Ru*T))
+  y' = A*sqrt(x)*y^(3/2)*e^(-Ea/(Ru*T)) - beta*y
+  T' = -T*delta + gamma*x
+SOURCE EXPECTED / NOTE:
+  No fixed polynomialized output in source; this is a combustion-style stress test.
+INTRODUCED:
+  count = 4
+  w_0 = sqrt(x)
+  w_1 = y^(3/2)
+  w_2 = e^(-Ea/(Ru*T))
+  w_3 = sqrt(y)
+OUTPUT:
+  x' = -A*w_0*w_1*w_2
+  y' = A*w_0*w_1*w_2 - beta*y
+  T' = -T*delta + gamma*x
+  w_0' = -1/2*A*w_1*w_2
+  w_1' = 3/2*A*w_0*w_1*w_2*w_3 - 3/2*beta*w_1
+  w_2' = -Ea*delta*w_2/(Ru*T) + Ea*gamma*w_2*x/(Ru*T^2)
+  w_3' = 1/2*A*w_0*w_1*w_2/w_3 - 1/2*beta*y/w_3
+
+PD internet systems: 11 passed, 0 failed, 11 total.

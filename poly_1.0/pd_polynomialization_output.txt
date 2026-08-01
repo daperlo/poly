@@ -1,0 +1,2880 @@
+PD polynomialization version: 2026-08-02-worklist-polynomialization
+
+RUNNING poly_single_1
+
+========================================================================
+[OK] poly_single_1
+------------------------------------------------------------------------
+INPUT:
+  x' = a + b + 2*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = a + b + 2*x
+
+RUNNING poly_single_2
+
+========================================================================
+[OK] poly_single_2
+------------------------------------------------------------------------
+INPUT:
+  x' = x^2 + a + b + 2*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^2 + a + b + 2*x
+
+RUNNING poly_single_3
+
+========================================================================
+[OK] poly_single_3
+------------------------------------------------------------------------
+INPUT:
+  x' = x^3 + a + b + 3*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^3 + a + b + 3*x
+
+RUNNING poly_single_4
+
+========================================================================
+[OK] poly_single_4
+------------------------------------------------------------------------
+INPUT:
+  x' = x^4 + a + b + 4*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^4 + a + b + 4*x
+
+RUNNING poly_single_5
+
+========================================================================
+[OK] poly_single_5
+------------------------------------------------------------------------
+INPUT:
+  x' = x^5 + a + b + 5*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^5 + a + b + 5*x
+
+RUNNING poly_single_6
+
+========================================================================
+[OK] poly_single_6
+------------------------------------------------------------------------
+INPUT:
+  x' = x^6 + a + b + 6*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^6 + a + b + 6*x
+
+RUNNING poly_single_7
+
+========================================================================
+[OK] poly_single_7
+------------------------------------------------------------------------
+INPUT:
+  x' = x^7 + a + b + 7*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^7 + a + b + 7*x
+
+RUNNING poly_single_8
+
+========================================================================
+[OK] poly_single_8
+------------------------------------------------------------------------
+INPUT:
+  x' = x^8 + a + b + 8*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^8 + a + b + 8*x
+
+RUNNING poly_single_9
+
+========================================================================
+[OK] poly_single_9
+------------------------------------------------------------------------
+INPUT:
+  x' = x^9 + a + b + 9*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^9 + a + b + 9*x
+
+RUNNING poly_single_10
+
+========================================================================
+[OK] poly_single_10
+------------------------------------------------------------------------
+INPUT:
+  x' = x^10 + a + b + 10*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^10 + a + b + 10*x
+
+RUNNING poly_single_11
+
+========================================================================
+[OK] poly_single_11
+------------------------------------------------------------------------
+INPUT:
+  x' = x^11 + a + b + 11*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^11 + a + b + 11*x
+
+RUNNING poly_single_12
+
+========================================================================
+[OK] poly_single_12
+------------------------------------------------------------------------
+INPUT:
+  x' = x^12 + a + b + 12*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^12 + a + b + 12*x
+
+RUNNING poly_single_13
+
+========================================================================
+[OK] poly_single_13
+------------------------------------------------------------------------
+INPUT:
+  x' = x^13 + a + b + 13*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^13 + a + b + 13*x
+
+RUNNING poly_single_14
+
+========================================================================
+[OK] poly_single_14
+------------------------------------------------------------------------
+INPUT:
+  x' = x^14 + a + b + 14*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^14 + a + b + 14*x
+
+RUNNING poly_single_15
+
+========================================================================
+[OK] poly_single_15
+------------------------------------------------------------------------
+INPUT:
+  x' = x^15 + a + b + 15*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^15 + a + b + 15*x
+
+RUNNING poly_single_16
+
+========================================================================
+[OK] poly_single_16
+------------------------------------------------------------------------
+INPUT:
+  x' = x^16 + a + b + 16*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^16 + a + b + 16*x
+
+RUNNING poly_single_17
+
+========================================================================
+[OK] poly_single_17
+------------------------------------------------------------------------
+INPUT:
+  x' = x^17 + a + b + 17*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^17 + a + b + 17*x
+
+RUNNING poly_single_18
+
+========================================================================
+[OK] poly_single_18
+------------------------------------------------------------------------
+INPUT:
+  x' = x^18 + a + b + 18*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^18 + a + b + 18*x
+
+RUNNING poly_single_19
+
+========================================================================
+[OK] poly_single_19
+------------------------------------------------------------------------
+INPUT:
+  x' = x^19 + a + b + 19*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^19 + a + b + 19*x
+
+RUNNING poly_single_20
+
+========================================================================
+[OK] poly_single_20
+------------------------------------------------------------------------
+INPUT:
+  x' = x^20 + a + b + 20*x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x^20 + a + b + 20*x
+
+RUNNING laurent_default_1
+
+========================================================================
+[OK] laurent_default_1
+------------------------------------------------------------------------
+INPUT:
+  x' = x + 1/x
+OPTIONS:
+  {'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x + 1/x
+
+RUNNING laurent_default_2
+
+========================================================================
+[OK] laurent_default_2
+------------------------------------------------------------------------
+INPUT:
+  x' = x + 1/x^2
+OPTIONS:
+  {'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x + 1/x^2
+
+RUNNING laurent_default_3
+
+========================================================================
+[OK] laurent_default_3
+------------------------------------------------------------------------
+INPUT:
+  x' = x + 1/x^3
+OPTIONS:
+  {'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x + 1/x^3
+
+RUNNING laurent_default_4
+
+========================================================================
+[OK] laurent_default_4
+------------------------------------------------------------------------
+INPUT:
+  x' = x + 1/x^4
+OPTIONS:
+  {'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x + 1/x^4
+
+RUNNING laurent_default_5
+
+========================================================================
+[OK] laurent_default_5
+------------------------------------------------------------------------
+INPUT:
+  x' = x + 1/x^5
+OPTIONS:
+  {'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x + 1/x^5
+
+RUNNING laurent_default_6
+
+========================================================================
+[OK] laurent_default_6
+------------------------------------------------------------------------
+INPUT:
+  x' = x + 1/x^6
+OPTIONS:
+  {'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x + 1/x^6
+
+RUNNING laurent_default_7
+
+========================================================================
+[OK] laurent_default_7
+------------------------------------------------------------------------
+INPUT:
+  x' = x + 1/x^7
+OPTIONS:
+  {'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x + 1/x^7
+
+RUNNING laurent_default_8
+
+========================================================================
+[OK] laurent_default_8
+------------------------------------------------------------------------
+INPUT:
+  x' = x + 1/x^8
+OPTIONS:
+  {'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x + 1/x^8
+
+RUNNING laurent_default_9
+
+========================================================================
+[OK] laurent_default_9
+------------------------------------------------------------------------
+INPUT:
+  x' = x + 1/x^9
+OPTIONS:
+  {'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x + 1/x^9
+
+RUNNING laurent_default_10
+
+========================================================================
+[OK] laurent_default_10
+------------------------------------------------------------------------
+INPUT:
+  x' = x + 1/x^10
+OPTIONS:
+  {'upper_bound': 0}
+INTRODUCED:
+  count = 0
+  <none>
+OUTPUT:
+  x' = x + 1/x^10
+
+RUNNING negative_power_no_laurent_1
+
+========================================================================
+[OK] negative_power_no_laurent_1
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/x
+OPTIONS:
+  {'upper_bound': 3, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/x
+OUTPUT:
+  x' = w_0
+  w_0' = -w_0^3
+
+RUNNING negative_power_no_laurent_2
+
+========================================================================
+[OK] negative_power_no_laurent_2
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(-2)
+OPTIONS:
+  {'upper_bound': 3, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/x
+OUTPUT:
+  x' = w_0^2
+  w_0' = -w_0^4
+
+RUNNING negative_power_no_laurent_3
+
+========================================================================
+[OK] negative_power_no_laurent_3
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(-3)
+OPTIONS:
+  {'upper_bound': 3, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/x
+OUTPUT:
+  x' = w_0^3
+  w_0' = -w_0^5
+
+RUNNING negative_power_no_laurent_4
+
+========================================================================
+[OK] negative_power_no_laurent_4
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(-4)
+OPTIONS:
+  {'upper_bound': 3, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/x
+OUTPUT:
+  x' = w_0^4
+  w_0' = -w_0^6
+
+RUNNING negative_power_no_laurent_5
+
+========================================================================
+[OK] negative_power_no_laurent_5
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(-5)
+OPTIONS:
+  {'upper_bound': 3, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/x
+OUTPUT:
+  x' = w_0^5
+  w_0' = -w_0^7
+
+RUNNING negative_power_no_laurent_6
+
+========================================================================
+[OK] negative_power_no_laurent_6
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(-6)
+OPTIONS:
+  {'upper_bound': 3, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/x
+OUTPUT:
+  x' = w_0^6
+  w_0' = -w_0^8
+
+RUNNING negative_power_no_laurent_7
+
+========================================================================
+[OK] negative_power_no_laurent_7
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(-7)
+OPTIONS:
+  {'upper_bound': 3, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/x
+OUTPUT:
+  x' = w_0^7
+  w_0' = -w_0^9
+
+RUNNING negative_power_no_laurent_8
+
+========================================================================
+[OK] negative_power_no_laurent_8
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(-8)
+OPTIONS:
+  {'upper_bound': 3, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/x
+OUTPUT:
+  x' = w_0^8
+  w_0' = -w_0^10
+
+RUNNING negative_power_no_laurent_9
+
+========================================================================
+[OK] negative_power_no_laurent_9
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(-9)
+OPTIONS:
+  {'upper_bound': 3, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/x
+OUTPUT:
+  x' = w_0^9
+  w_0' = -w_0^11
+
+RUNNING negative_power_no_laurent_10
+
+========================================================================
+[OK] negative_power_no_laurent_10
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(-10)
+OPTIONS:
+  {'upper_bound': 3, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/x
+OUTPUT:
+  x' = w_0^10
+  w_0' = -w_0^12
+
+RUNNING exp_multiple_1
+
+========================================================================
+[OK] exp_multiple_1
+------------------------------------------------------------------------
+INPUT:
+  x' = 2*e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 1
+  w_0 = e^x
+OUTPUT:
+  x' = 2*w_0
+  w_0' = 2*w_0^2
+
+RUNNING exp_multiple_2
+
+========================================================================
+[OK] exp_multiple_2
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(2*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(2*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 2*w_0*w_1 + 2*w_1^2
+
+RUNNING exp_multiple_3
+
+========================================================================
+[OK] exp_multiple_3
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(3*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(3*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 3*w_0*w_1 + 3*w_1^2
+
+RUNNING exp_multiple_4
+
+========================================================================
+[OK] exp_multiple_4
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(4*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(4*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 4*w_0*w_1 + 4*w_1^2
+
+RUNNING exp_multiple_5
+
+========================================================================
+[OK] exp_multiple_5
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(5*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(5*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 5*w_0*w_1 + 5*w_1^2
+
+RUNNING exp_multiple_6
+
+========================================================================
+[OK] exp_multiple_6
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(6*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(6*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 6*w_0*w_1 + 6*w_1^2
+
+RUNNING exp_multiple_7
+
+========================================================================
+[OK] exp_multiple_7
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(7*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(7*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 7*w_0*w_1 + 7*w_1^2
+
+RUNNING exp_multiple_8
+
+========================================================================
+[OK] exp_multiple_8
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(8*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(8*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 8*w_0*w_1 + 8*w_1^2
+
+RUNNING exp_multiple_9
+
+========================================================================
+[OK] exp_multiple_9
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(9*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(9*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 9*w_0*w_1 + 9*w_1^2
+
+RUNNING exp_multiple_10
+
+========================================================================
+[OK] exp_multiple_10
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(10*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(10*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 10*w_0*w_1 + 10*w_1^2
+
+RUNNING exp_multiple_11
+
+========================================================================
+[OK] exp_multiple_11
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(11*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(11*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 11*w_0*w_1 + 11*w_1^2
+
+RUNNING exp_multiple_12
+
+========================================================================
+[OK] exp_multiple_12
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(12*x) + e^x
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = e^(12*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = 12*w_0*w_1 + 12*w_1^2
+
+RUNNING exp_parametric_0
+
+========================================================================
+[OK] exp_parametric_0
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(a*x)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 6}
+INTRODUCED:
+  count = 1
+  w_0 = e^(a*x)
+OUTPUT:
+  x' = w_0
+  w_0' = a*w_0^2
+
+RUNNING exp_parametric_1
+
+========================================================================
+[OK] exp_parametric_1
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(-a*x)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 6}
+INTRODUCED:
+  count = 1
+  w_0 = e^(-a*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -a*w_0^2
+
+RUNNING exp_parametric_2
+
+========================================================================
+[OK] exp_parametric_2
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(a*x + b)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 6}
+INTRODUCED:
+  count = 1
+  w_0 = e^(a*x + b)
+OUTPUT:
+  x' = w_0
+  w_0' = a*w_0^2
+
+RUNNING exp_parametric_3
+
+========================================================================
+[OK] exp_parametric_3
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(2*a*x)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 6}
+INTRODUCED:
+  count = 1
+  w_0 = e^(2*a*x)
+OUTPUT:
+  x' = w_0
+  w_0' = 2*a*w_0^2
+
+RUNNING exp_parametric_4
+
+========================================================================
+[OK] exp_parametric_4
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(a*(x + y))
+  y' = x + y
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 6}
+INTRODUCED:
+  count = 1
+  w_0 = e^(a*x + a*y)
+OUTPUT:
+  x' = w_0
+  y' = x + y
+  w_0' = a*w_0^2 + a*w_0*x + a*w_0*y
+
+RUNNING exp_parametric_5
+
+========================================================================
+[OK] exp_parametric_5
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(2*a*x) + e^(a*x)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 6}
+INTRODUCED:
+  count = 2
+  w_0 = e^(a*x)
+  w_1 = e^(2*a*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = a*w_0^2 + a*w_0*w_1
+  w_1' = 2*a*w_0*w_1 + 2*a*w_1^2
+
+RUNNING exp_parametric_6
+
+========================================================================
+[OK] exp_parametric_6
+------------------------------------------------------------------------
+INPUT:
+  x' = c*e^(a*x + b)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 6}
+INTRODUCED:
+  count = 1
+  w_0 = e^(a*x + b)
+OUTPUT:
+  x' = c*w_0
+  w_0' = a*c*w_0^2
+
+RUNNING exp_parametric_7
+
+========================================================================
+[OK] exp_parametric_7
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(a*x - b*y)
+  y' = x + y
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 6}
+INTRODUCED:
+  count = 1
+  w_0 = e^(a*x - b*y)
+OUTPUT:
+  x' = w_0
+  y' = x + y
+  w_0' = a*w_0^2 - b*w_0*x - b*w_0*y
+
+RUNNING exp_parametric_8
+
+========================================================================
+[OK] exp_parametric_8
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(a*x + b*y)
+  y' = x + y
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 6}
+INTRODUCED:
+  count = 1
+  w_0 = e^(a*x + b*y)
+OUTPUT:
+  x' = w_0
+  y' = x + y
+  w_0' = a*w_0^2 + b*w_0*x + b*w_0*y
+
+RUNNING exp_parametric_9
+
+========================================================================
+[OK] exp_parametric_9
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(2*a*(x - y)) + e^(a*(x - y))
+  y' = x + y
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 6}
+INTRODUCED:
+  count = 2
+  w_0 = e^(a*x - a*y)
+  w_1 = e^(2*a*x - 2*a*y)
+OUTPUT:
+  x' = w_0 + w_1
+  y' = x + y
+  w_0' = a*w_0^2 + a*w_0*w_1 - a*w_0*x - a*w_0*y
+  w_1' = 2*a*w_0*w_1 + 2*a*w_1^2 - 2*a*w_1*x - 2*a*w_1*y
+
+RUNNING sin_linear_1
+
+========================================================================
+[OK] sin_linear_1
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(x)
+  w_1 = sin(x)
+OUTPUT:
+  x' = w_1
+  w_0' = -w_1^2
+  w_1' = w_0*w_1
+
+RUNNING cos_linear_1
+
+========================================================================
+[OK] cos_linear_1
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(x)
+  w_1 = sin(x)
+OUTPUT:
+  x' = w_0
+  w_0' = -w_0*w_1
+  w_1' = w_0^2
+
+RUNNING sin_linear_2
+
+========================================================================
+[OK] sin_linear_2
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(2*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(2*x)
+  w_1 = sin(2*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -2*w_1^2
+  w_1' = 2*w_0*w_1
+
+RUNNING cos_linear_2
+
+========================================================================
+[OK] cos_linear_2
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(2*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(2*x)
+  w_1 = sin(2*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -2*w_0*w_1
+  w_1' = 2*w_0^2
+
+RUNNING sin_linear_3
+
+========================================================================
+[OK] sin_linear_3
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(3*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(3*x)
+  w_1 = sin(3*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -3*w_1^2
+  w_1' = 3*w_0*w_1
+
+RUNNING cos_linear_3
+
+========================================================================
+[OK] cos_linear_3
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(3*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(3*x)
+  w_1 = sin(3*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -3*w_0*w_1
+  w_1' = 3*w_0^2
+
+RUNNING sin_linear_4
+
+========================================================================
+[OK] sin_linear_4
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(4*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(4*x)
+  w_1 = sin(4*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -4*w_1^2
+  w_1' = 4*w_0*w_1
+
+RUNNING cos_linear_4
+
+========================================================================
+[OK] cos_linear_4
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(4*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(4*x)
+  w_1 = sin(4*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -4*w_0*w_1
+  w_1' = 4*w_0^2
+
+RUNNING sin_linear_5
+
+========================================================================
+[OK] sin_linear_5
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(5*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(5*x)
+  w_1 = sin(5*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -5*w_1^2
+  w_1' = 5*w_0*w_1
+
+RUNNING cos_linear_5
+
+========================================================================
+[OK] cos_linear_5
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(5*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(5*x)
+  w_1 = sin(5*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -5*w_0*w_1
+  w_1' = 5*w_0^2
+
+RUNNING sin_linear_6
+
+========================================================================
+[OK] sin_linear_6
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(6*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(6*x)
+  w_1 = sin(6*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -6*w_1^2
+  w_1' = 6*w_0*w_1
+
+RUNNING cos_linear_6
+
+========================================================================
+[OK] cos_linear_6
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(6*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(6*x)
+  w_1 = sin(6*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -6*w_0*w_1
+  w_1' = 6*w_0^2
+
+RUNNING sin_linear_7
+
+========================================================================
+[OK] sin_linear_7
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(7*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(7*x)
+  w_1 = sin(7*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -7*w_1^2
+  w_1' = 7*w_0*w_1
+
+RUNNING cos_linear_7
+
+========================================================================
+[OK] cos_linear_7
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(7*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(7*x)
+  w_1 = sin(7*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -7*w_0*w_1
+  w_1' = 7*w_0^2
+
+RUNNING sin_linear_8
+
+========================================================================
+[OK] sin_linear_8
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(8*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(8*x)
+  w_1 = sin(8*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -8*w_1^2
+  w_1' = 8*w_0*w_1
+
+RUNNING cos_linear_8
+
+========================================================================
+[OK] cos_linear_8
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(8*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(8*x)
+  w_1 = sin(8*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -8*w_0*w_1
+  w_1' = 8*w_0^2
+
+RUNNING sin_linear_9
+
+========================================================================
+[OK] sin_linear_9
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(9*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(9*x)
+  w_1 = sin(9*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -9*w_1^2
+  w_1' = 9*w_0*w_1
+
+RUNNING cos_linear_9
+
+========================================================================
+[OK] cos_linear_9
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(9*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(9*x)
+  w_1 = sin(9*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -9*w_0*w_1
+  w_1' = 9*w_0^2
+
+RUNNING sin_linear_10
+
+========================================================================
+[OK] sin_linear_10
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(10*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(10*x)
+  w_1 = sin(10*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -10*w_1^2
+  w_1' = 10*w_0*w_1
+
+RUNNING cos_linear_10
+
+========================================================================
+[OK] cos_linear_10
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(10*x)
+OPTIONS:
+  {'upper_bound': 4}
+INTRODUCED:
+  count = 2
+  w_0 = cos(10*x)
+  w_1 = sin(10*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -10*w_0*w_1
+  w_1' = 10*w_0^2
+
+RUNNING trig_parametric_0
+
+========================================================================
+[OK] trig_parametric_0
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(a*x)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 8}
+INTRODUCED:
+  count = 2
+  w_0 = cos(a*x)
+  w_1 = sin(a*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -a*w_1^2
+  w_1' = a*w_0*w_1
+
+RUNNING trig_parametric_1
+
+========================================================================
+[OK] trig_parametric_1
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(a*x)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 8}
+INTRODUCED:
+  count = 2
+  w_0 = cos(a*x)
+  w_1 = sin(a*x)
+OUTPUT:
+  x' = w_0
+  w_0' = -a*w_0*w_1
+  w_1' = a*w_0^2
+
+RUNNING trig_parametric_2
+
+========================================================================
+[OK] trig_parametric_2
+------------------------------------------------------------------------
+INPUT:
+  x' = x*sin(a*x)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 8}
+INTRODUCED:
+  count = 2
+  w_0 = cos(a*x)
+  w_1 = sin(a*x)
+OUTPUT:
+  x' = w_1*x
+  w_0' = -a*w_1^2*x
+  w_1' = a*w_0*w_1*x
+
+RUNNING trig_parametric_3
+
+========================================================================
+[OK] trig_parametric_3
+------------------------------------------------------------------------
+INPUT:
+  x' = y*cos(a*x + b*y)
+  y' = x - y
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 8}
+INTRODUCED:
+  count = 2
+  w_0 = cos(a*x + b*y)
+  w_1 = sin(a*x + b*y)
+OUTPUT:
+  x' = w_0*y
+  y' = x - y
+  w_0' = -a*w_0*w_1*y - b*w_1*x + b*w_1*y
+  w_1' = a*w_0^2*y + b*w_0*x - b*w_0*y
+
+RUNNING trig_parametric_4
+
+========================================================================
+[OK] trig_parametric_4
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(a*(x + y))
+  y' = x - y
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 8}
+INTRODUCED:
+  count = 2
+  w_0 = cos(a*x + a*y)
+  w_1 = sin(a*x + a*y)
+OUTPUT:
+  x' = w_1
+  y' = x - y
+  w_0' = -a*w_1^2 - a*w_1*x + a*w_1*y
+  w_1' = a*w_0*w_1 + a*w_0*x - a*w_0*y
+
+RUNNING trig_parametric_5
+
+========================================================================
+[OK] trig_parametric_5
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(a*(x - y))
+  y' = x - y
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 8}
+INTRODUCED:
+  count = 2
+  w_0 = cos(a*x - a*y)
+  w_1 = sin(a*x - a*y)
+OUTPUT:
+  x' = w_0
+  y' = x - y
+  w_0' = -a*w_0*w_1 + a*w_1*x - a*w_1*y
+  w_1' = a*w_0^2 - a*w_0*x + a*w_0*y
+
+RUNNING trig_parametric_6
+
+========================================================================
+[OK] trig_parametric_6
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(y)*sin(x)
+  y' = x - y
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 8}
+INTRODUCED:
+  count = 4
+  w_0 = cos(x)
+  w_1 = cos(y)
+  w_2 = sin(x)
+  w_3 = sin(y)
+OUTPUT:
+  x' = w_1*w_2
+  y' = x - y
+  w_0' = -w_1*w_2^2
+  w_1' = -w_3*x + w_3*y
+  w_2' = w_0*w_1*w_2
+  w_3' = w_1*x - w_1*y
+
+RUNNING trig_parametric_7
+
+========================================================================
+[OK] trig_parametric_7
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(x - y) + sin(x + y)
+  y' = x - y
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 8}
+INTRODUCED:
+  count = 4
+  w_0 = cos(x + y)
+  w_1 = cos(x - y)
+  w_2 = sin(x + y)
+  w_3 = sin(x - y)
+OUTPUT:
+  x' = w_1 + w_2
+  y' = x - y
+  w_0' = -w_1*w_2 - w_2^2 - w_2*x + w_2*y
+  w_1' = -w_1*w_3 - w_2*w_3 + w_3*x - w_3*y
+  w_2' = w_0*w_1 + w_0*w_2 + w_0*x - w_0*y
+  w_3' = w_1^2 + w_1*w_2 - w_1*x + w_1*y
+
+RUNNING trig_parametric_8
+
+========================================================================
+[OK] trig_parametric_8
+------------------------------------------------------------------------
+INPUT:
+  x' = a*cos(c*x)*sin(b*x)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 8}
+INTRODUCED:
+  count = 4
+  w_0 = cos(b*x)
+  w_1 = cos(c*x)
+  w_2 = sin(b*x)
+  w_3 = sin(c*x)
+OUTPUT:
+  x' = a*w_1*w_2
+  w_0' = -a*b*w_1*w_2^2
+  w_1' = -a*c*w_1*w_2*w_3
+  w_2' = a*b*w_0*w_1*w_2
+  w_3' = a*c*w_1^2*w_2
+
+RUNNING trig_parametric_9
+
+========================================================================
+[OK] trig_parametric_9
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(e^x)
+OPTIONS:
+  {'parameters': [a, b, c], 'upper_bound': 8}
+INTRODUCED:
+  count = 3
+  w_0 = e^x
+  w_1 = cos(e^x)
+  w_2 = sin(e^x)
+OUTPUT:
+  x' = w_2
+  w_0' = w_0*w_2
+  w_1' = -w_0*w_2^2
+  w_2' = w_0*w_1*w_2
+
+RUNNING sigmoid_1
+
+========================================================================
+[OK] sigmoid_1
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^x + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = 1/(e^x + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = w_0*w_1
+  w_1' = -w_0*w_1^3
+
+RUNNING sigmoid_2
+
+========================================================================
+[OK] sigmoid_2
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(2*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(2*x)
+  w_1 = 1/(e^(2*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 2*w_0*w_1
+  w_1' = -2*w_0*w_1^3
+
+RUNNING sigmoid_3
+
+========================================================================
+[OK] sigmoid_3
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(3*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(3*x)
+  w_1 = 1/(e^(3*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 3*w_0*w_1
+  w_1' = -3*w_0*w_1^3
+
+RUNNING sigmoid_4
+
+========================================================================
+[OK] sigmoid_4
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(4*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(4*x)
+  w_1 = 1/(e^(4*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 4*w_0*w_1
+  w_1' = -4*w_0*w_1^3
+
+RUNNING sigmoid_5
+
+========================================================================
+[OK] sigmoid_5
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(5*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(5*x)
+  w_1 = 1/(e^(5*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 5*w_0*w_1
+  w_1' = -5*w_0*w_1^3
+
+RUNNING sigmoid_6
+
+========================================================================
+[OK] sigmoid_6
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(6*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(6*x)
+  w_1 = 1/(e^(6*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 6*w_0*w_1
+  w_1' = -6*w_0*w_1^3
+
+RUNNING sigmoid_7
+
+========================================================================
+[OK] sigmoid_7
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(7*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(7*x)
+  w_1 = 1/(e^(7*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 7*w_0*w_1
+  w_1' = -7*w_0*w_1^3
+
+RUNNING sigmoid_8
+
+========================================================================
+[OK] sigmoid_8
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(8*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(8*x)
+  w_1 = 1/(e^(8*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 8*w_0*w_1
+  w_1' = -8*w_0*w_1^3
+
+RUNNING sigmoid_9
+
+========================================================================
+[OK] sigmoid_9
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(9*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(9*x)
+  w_1 = 1/(e^(9*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 9*w_0*w_1
+  w_1' = -9*w_0*w_1^3
+
+RUNNING sigmoid_10
+
+========================================================================
+[OK] sigmoid_10
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(10*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(10*x)
+  w_1 = 1/(e^(10*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 10*w_0*w_1
+  w_1' = -10*w_0*w_1^3
+
+RUNNING sigmoid_11
+
+========================================================================
+[OK] sigmoid_11
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(11*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(11*x)
+  w_1 = 1/(e^(11*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 11*w_0*w_1
+  w_1' = -11*w_0*w_1^3
+
+RUNNING sigmoid_12
+
+========================================================================
+[OK] sigmoid_12
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(12*x) + 1)
+OPTIONS:
+  {'upper_bound': 5}
+INTRODUCED:
+  count = 2
+  w_0 = e^(12*x)
+  w_1 = 1/(e^(12*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = 12*w_0*w_1
+  w_1' = -12*w_0*w_1^3
+
+RUNNING rational_0
+
+========================================================================
+[OK] rational_0
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(a + x)
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 8, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/(a + x)
+OUTPUT:
+  x' = w_0
+  w_0' = -w_0^3
+
+RUNNING rational_1
+
+========================================================================
+[OK] rational_1
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(x^2 + a)
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 8, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = 1/(x^2 + a)
+OUTPUT:
+  x' = w_0
+  w_0' = -2*w_0^3*x
+
+RUNNING rational_2
+
+========================================================================
+[OK] rational_2
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(a + e^x)
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 8, 'allow_laurent': False}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = 1/(a + e^x)
+OUTPUT:
+  x' = w_1
+  w_0' = w_0*w_1
+  w_1' = -w_0*w_1^3
+
+RUNNING rational_3
+
+========================================================================
+[OK] rational_3
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(a + x + e^x)
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 8, 'allow_laurent': False}
+INTRODUCED:
+  count = 2
+  w_0 = e^x
+  w_1 = 1/(a + x + e^x)
+OUTPUT:
+  x' = w_1
+  w_0' = w_0*w_1
+  w_1' = -w_0*w_1^3 - w_1^3
+
+RUNNING rational_4
+
+========================================================================
+[OK] rational_4
+------------------------------------------------------------------------
+INPUT:
+  x' = x/(a + e^(2*x))
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 8, 'allow_laurent': False}
+INTRODUCED:
+  count = 2
+  w_0 = e^(2*x)
+  w_1 = 1/(a + e^(2*x))
+OUTPUT:
+  x' = w_1*x
+  w_0' = 2*w_0*w_1*x
+  w_1' = -2*w_0*w_1^3*x
+
+RUNNING rational_5
+
+========================================================================
+[OK] rational_5
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(a + sin(x))
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 8, 'allow_laurent': False}
+INTRODUCED:
+  count = 3
+  w_0 = cos(x)
+  w_1 = sin(x)
+  w_2 = 1/(a + sin(x))
+OUTPUT:
+  x' = w_2
+  w_0' = -w_1*w_2
+  w_1' = w_0*w_2
+  w_2' = -w_0*w_2^3
+
+RUNNING rational_6
+
+========================================================================
+[OK] rational_6
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(a + cos(x))
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 8, 'allow_laurent': False}
+INTRODUCED:
+  count = 3
+  w_0 = cos(x)
+  w_1 = sin(x)
+  w_2 = 1/(a + cos(x))
+OUTPUT:
+  x' = w_2
+  w_0' = -w_1*w_2
+  w_1' = w_0*w_2
+  w_2' = w_1*w_2^3
+
+RUNNING rational_7
+
+========================================================================
+[OK] rational_7
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(a + cos(x) + sin(x))
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 8, 'allow_laurent': False}
+INTRODUCED:
+  count = 3
+  w_0 = cos(x)
+  w_1 = sin(x)
+  w_2 = 1/(a + cos(x) + sin(x))
+OUTPUT:
+  x' = w_2
+  w_0' = -w_1*w_2
+  w_1' = w_0*w_2
+  w_2' = -w_0*w_2^3 + w_1*w_2^3
+
+RUNNING power_0
+
+========================================================================
+[OK] power_0
+------------------------------------------------------------------------
+INPUT:
+  x' = x^a
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 1
+  w_0 = x^a
+OUTPUT:
+  x' = w_0
+  w_0' = a*w_0^2/x
+
+RUNNING power_1
+
+========================================================================
+[OK] power_1
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(x^a)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 2
+  w_0 = x^a
+  w_1 = 1/(x^a)
+OUTPUT:
+  x' = w_1
+  w_0' = a/x
+  w_1' = -a*w_1^2/x
+
+RUNNING power_2
+
+========================================================================
+[OK] power_2
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(a + 1)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 1
+  w_0 = x^a
+OUTPUT:
+  x' = w_0*x
+  w_0' = a*w_0^2
+
+RUNNING power_3
+
+========================================================================
+[OK] power_3
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(2*a)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 1
+  w_0 = x^(2*a)
+OUTPUT:
+  x' = w_0
+  w_0' = 2*a*w_0^2/x
+
+RUNNING power_4
+
+========================================================================
+[OK] power_4
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(1/2*a)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 1
+  w_0 = x^(1/2*a)
+OUTPUT:
+  x' = w_0
+  w_0' = 1/2*a*w_0^2/x
+
+RUNNING power_5
+
+========================================================================
+[OK] power_5
+------------------------------------------------------------------------
+INPUT:
+  x' = sqrt(x + 1)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 1
+  w_0 = sqrt(x + 1)
+OUTPUT:
+  x' = w_0
+  w_0' = 1/2
+
+RUNNING power_6
+
+========================================================================
+[OK] power_6
+------------------------------------------------------------------------
+INPUT:
+  x' = (x + 1)^(3/2)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 1
+  w_0 = (x + 1)^(3/2)
+OUTPUT:
+  x' = w_0
+  w_0' = 3/2*x^2 + 3*x + 3/2
+
+RUNNING power_7
+
+========================================================================
+[OK] power_7
+------------------------------------------------------------------------
+INPUT:
+  x' = (a + x)^b
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 2
+  w_0 = (a + x)^b
+  w_1 = 1/(a + x)
+OUTPUT:
+  x' = w_0
+  w_0' = b*w_0^2*w_1
+  w_1' = -w_0*w_1^2
+
+RUNNING power_8
+
+========================================================================
+[OK] power_8
+------------------------------------------------------------------------
+INPUT:
+  x' = (x^2 + a)^b
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 2
+  w_0 = (x^2 + a)^b
+  w_1 = 1/(x^2 + a)
+OUTPUT:
+  x' = w_0
+  w_0' = 2*b*w_0^2*w_1*x
+  w_1' = -2*w_0*w_1^2*x
+
+RUNNING power_9
+
+========================================================================
+[OK] power_9
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(2*a) + x^a
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 2
+  w_0 = x^a
+  w_1 = x^(2*a)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = a*w_0^2/x + a*w_0*w_1/x
+  w_1' = 2*a*w_0*w_1/x + 2*a*w_1^2/x
+
+RUNNING power_10
+
+========================================================================
+[OK] power_10
+------------------------------------------------------------------------
+INPUT:
+  x' = x^(2*a + 2*b) + x^(a + b)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 4
+  w_0 = x^a
+  w_1 = x^b
+  w_2 = x^(2*a)
+  w_3 = x^(2*b)
+OUTPUT:
+  x' = w_0*w_1 + w_2*w_3
+  w_0' = a*w_0^2*w_1/x + a*w_0*w_2*w_3/x
+  w_1' = b*w_0*w_1^2/x + b*w_1*w_2*w_3/x
+  w_2' = 2*a*w_0*w_1*w_2/x + 2*a*w_2^2*w_3/x
+  w_3' = 2*b*w_0*w_1*w_3/x + 2*b*w_2*w_3^2/x
+
+RUNNING power_11
+
+========================================================================
+[OK] power_11
+------------------------------------------------------------------------
+INPUT:
+  x' = (x*y)^a
+  y' = x + y
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 8}
+INTRODUCED:
+  count = 1
+  w_0 = (x*y)^a
+OUTPUT:
+  x' = w_0
+  y' = x + y
+  w_0' = a*w_0 + a*w_0^2/x + a*w_0*x/y
+
+RUNNING nested_0
+
+========================================================================
+[OK] nested_0
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(e^x)
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 10}
+INTRODUCED:
+  count = 3
+  w_0 = e^x
+  w_1 = cos(e^x)
+  w_2 = sin(e^x)
+OUTPUT:
+  x' = w_2
+  w_0' = w_0*w_2
+  w_1' = -w_0*w_2^2
+  w_2' = w_0*w_1*w_2
+
+RUNNING nested_1
+
+========================================================================
+[OK] nested_1
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(e^x)
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 10}
+INTRODUCED:
+  count = 3
+  w_0 = e^x
+  w_1 = cos(e^x)
+  w_2 = sin(e^x)
+OUTPUT:
+  x' = w_1
+  w_0' = w_0*w_1
+  w_1' = -w_0*w_1*w_2
+  w_2' = w_0*w_1^2
+
+RUNNING nested_2
+
+========================================================================
+[OK] nested_2
+------------------------------------------------------------------------
+INPUT:
+  x' = e^sin(x)
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 10}
+INTRODUCED:
+  count = 3
+  w_0 = cos(x)
+  w_1 = sin(x)
+  w_2 = e^sin(x)
+OUTPUT:
+  x' = w_2
+  w_0' = -w_1*w_2
+  w_1' = w_0*w_2
+  w_2' = w_0*w_2^2
+
+RUNNING nested_3
+
+========================================================================
+[OK] nested_3
+------------------------------------------------------------------------
+INPUT:
+  x' = e^cos(x)
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 10}
+INTRODUCED:
+  count = 3
+  w_0 = cos(x)
+  w_1 = sin(x)
+  w_2 = e^cos(x)
+OUTPUT:
+  x' = w_2
+  w_0' = -w_1*w_2
+  w_1' = w_0*w_2
+  w_2' = -w_1*w_2^2
+
+RUNNING nested_4
+
+========================================================================
+[OK] nested_4
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(e^(2*x))
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 10}
+INTRODUCED:
+  count = 3
+  w_0 = e^(2*x)
+  w_1 = cos(e^(2*x))
+  w_2 = sin(e^(2*x))
+OUTPUT:
+  x' = w_2
+  w_0' = 2*w_0*w_2
+  w_1' = -2*w_0*w_2^2
+  w_2' = 2*w_0*w_1*w_2
+
+RUNNING nested_5
+
+========================================================================
+[OK] nested_5
+------------------------------------------------------------------------
+INPUT:
+  x' = cos(e^(a*x))
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 10}
+INTRODUCED:
+  count = 3
+  w_0 = e^(a*x)
+  w_1 = cos(e^(a*x))
+  w_2 = sin(e^(a*x))
+OUTPUT:
+  x' = w_1
+  w_0' = a*w_0*w_1
+  w_1' = -a*w_0*w_1*w_2
+  w_2' = a*w_0*w_1^2
+
+RUNNING nested_6
+
+========================================================================
+[OK] nested_6
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(sin(a*x))
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 10}
+INTRODUCED:
+  count = 3
+  w_0 = cos(a*x)
+  w_1 = sin(a*x)
+  w_2 = e^(sin(a*x))
+OUTPUT:
+  x' = w_2
+  w_0' = -a*w_1*w_2
+  w_1' = a*w_0*w_2
+  w_2' = a*w_0*w_2^2
+
+RUNNING nested_7
+
+========================================================================
+[OK] nested_7
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(1/(e^x + 1))
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 10}
+INTRODUCED:
+  count = 4
+  w_0 = e^x
+  w_1 = 1/(e^x + 1)
+  w_2 = cos(1/(e^x + 1))
+  w_3 = sin(1/(e^x + 1))
+OUTPUT:
+  x' = w_3
+  w_0' = w_0*w_3
+  w_1' = -w_0*w_1^2*w_3
+  w_2' = w_0*w_1^2*w_3^2
+  w_3' = -w_0*w_1^2*w_2*w_3
+
+RUNNING nested_8
+
+========================================================================
+[OK] nested_8
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(1/(x + 1))
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 10}
+INTRODUCED:
+  count = 2
+  w_0 = 1/(x + 1)
+  w_1 = e^(1/(x + 1))
+OUTPUT:
+  x' = w_1
+  w_0' = -w_0^2*w_1
+  w_1' = -w_0^2*w_1^2
+
+RUNNING nested_9
+
+========================================================================
+[OK] nested_9
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(sqrt(x + 1))
+OPTIONS:
+  {'parameters': [a], 'upper_bound': 10}
+INTRODUCED:
+  count = 3
+  w_0 = sqrt(x + 1)
+  w_1 = cos(sqrt(x + 1))
+  w_2 = sin(sqrt(x + 1))
+OUTPUT:
+  x' = w_2
+  w_0' = 1/2*w_2/w_0
+  w_1' = -1/2*w_2^2/w_0
+  w_2' = 1/2*w_1*w_2/w_0
+
+RUNNING multi_0
+
+========================================================================
+[OK] multi_0
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(y)
+  y' = cos(x)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10}
+INTRODUCED:
+  count = 4
+  w_0 = cos(y)
+  w_1 = sin(y)
+  w_2 = cos(x)
+  w_3 = sin(x)
+OUTPUT:
+  x' = w_1
+  y' = w_2
+  w_0' = -w_1*w_2
+  w_1' = w_0*w_2
+  w_2' = -w_1*w_3
+  w_3' = w_1*w_2
+
+RUNNING multi_1
+
+========================================================================
+[OK] multi_1
+------------------------------------------------------------------------
+INPUT:
+  x' = e^y
+  y' = x + y
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10}
+INTRODUCED:
+  count = 1
+  w_0 = e^y
+OUTPUT:
+  x' = w_0
+  y' = x + y
+  w_0' = w_0*x + w_0*y
+
+RUNNING multi_2
+
+========================================================================
+[OK] multi_2
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(x + y)
+  y' = cos(x - y)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10}
+INTRODUCED:
+  count = 4
+  w_0 = cos(x + y)
+  w_1 = sin(x + y)
+  w_2 = cos(x - y)
+  w_3 = sin(x - y)
+OUTPUT:
+  x' = w_1
+  y' = w_2
+  w_0' = -w_1^2 - w_1*w_2
+  w_1' = w_0*w_1 + w_0*w_2
+  w_2' = -w_1*w_3 + w_2*w_3
+  w_3' = w_1*w_2 - w_2^2
+
+RUNNING multi_3
+
+========================================================================
+[OK] multi_3
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^y + 1)
+  y' = x^2 + y
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10}
+INTRODUCED:
+  count = 2
+  w_0 = e^y
+  w_1 = 1/(e^y + 1)
+OUTPUT:
+  x' = w_1
+  y' = x^2 + y
+  w_0' = w_0*x^2 + w_0*y
+  w_1' = -w_0*w_1^2*x^2 - w_0*w_1^2*y
+
+RUNNING multi_4
+
+========================================================================
+[OK] multi_4
+------------------------------------------------------------------------
+INPUT:
+  x' = x^a
+  y' = y^b
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10}
+INTRODUCED:
+  count = 2
+  w_0 = x^a
+  w_1 = y^b
+OUTPUT:
+  x' = w_0
+  y' = w_1
+  w_0' = a*w_0^2/x
+  w_1' = b*w_1^2/y
+
+RUNNING multi_5
+
+========================================================================
+[OK] multi_5
+------------------------------------------------------------------------
+INPUT:
+  x' = e^x + e^y
+  y' = sin(x)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10}
+INTRODUCED:
+  count = 4
+  w_0 = e^x
+  w_1 = e^y
+  w_2 = cos(x)
+  w_3 = sin(x)
+OUTPUT:
+  x' = w_0 + w_1
+  y' = w_3
+  w_0' = w_0^2 + w_0*w_1
+  w_1' = w_1*w_3
+  w_2' = -w_0*w_3 - w_1*w_3
+  w_3' = w_0*w_2 + w_1*w_2
+
+RUNNING multi_6
+
+========================================================================
+[OK] multi_6
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(e^y)
+  y' = e^x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10}
+INTRODUCED:
+  count = 6
+  w_0 = e^y
+  w_1 = cos(e^y)
+  w_2 = sin(e^y)
+  w_3 = e^x
+  w_4 = e^(x + y)
+  w_5 = e^(2*x + y)
+OUTPUT:
+  x' = w_2
+  y' = w_3
+  w_0' = w_4
+  w_1' = -w_2*w_4
+  w_2' = w_1*w_4
+  w_3' = w_2*w_3
+  w_4' = w_2*w_4 + w_5
+  w_5' = 2*w_2*w_5 + w_3*w_5
+
+RUNNING multi_7
+
+========================================================================
+[OK] multi_7
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(x*y + a)
+  y' = x - y
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10}
+INTRODUCED:
+  count = 1
+  w_0 = 1/(x*y + a)
+OUTPUT:
+  x' = w_0
+  y' = x - y
+  w_0' = -w_0^2*x^2 - w_0^3*y + w_0^2*x*y
+
+RUNNING multi_8
+
+========================================================================
+[OK] multi_8
+------------------------------------------------------------------------
+INPUT:
+  x' = (x + y)^a
+  y' = x + y
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10}
+INTRODUCED:
+  count = 2
+  w_0 = (x + y)^a
+  w_1 = 1/(x + y)
+OUTPUT:
+  x' = w_0
+  y' = x + y
+  w_0' = a*w_0^2*w_1 + a*w_0*w_1*x + a*w_0*w_1*y
+  w_1' = -w_0*w_1^2 - w_1^2*x - w_1^2*y
+
+RUNNING multi_9
+
+========================================================================
+[OK] multi_9
+------------------------------------------------------------------------
+INPUT:
+  x' = e^y*sin(x)
+  y' = cos(y)*e^x
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10}
+INTRODUCED:
+  count = 9
+  w_0 = e^y
+  w_1 = cos(x)
+  w_2 = sin(x)
+  w_3 = e^x
+  w_4 = cos(y)
+  w_5 = sin(y)
+  w_6 = e^(x + y)
+  w_7 = e^(2*x + y)
+  w_8 = e^(x + 2*y)
+OUTPUT:
+  x' = w_0*w_2
+  y' = w_3*w_4
+  w_0' = w_4*w_6
+  w_1' = -w_0*w_2^2
+  w_2' = w_0*w_1*w_2
+  w_3' = w_2*w_6
+  w_4' = -w_3*w_4*w_5
+  w_5' = w_3*w_4^2
+  w_6' = w_4*w_7 + w_2*w_8
+  w_7' = 2*w_0*w_2*w_7 + w_3*w_4*w_7
+  w_8' = w_0*w_2*w_8 + 2*w_3*w_4*w_8
+
+RUNNING input_0
+
+========================================================================
+[OK] input_0
+------------------------------------------------------------------------
+INPUT:
+  x' = u + sin(u*x)
+OPTIONS:
+  {'parameters': [a, b], 'inputs': [u], 'upper_bound': 10}
+INTRODUCED:
+  count = 2
+  w_0 = cos(u*x)
+  w_1 = sin(u*x)
+OUTPUT:
+  x' = u + w_1
+  w_0' = -u^2*w_1 - u*w_1^2 - u_dot*w_1*x
+  w_1' = u^2*w_0 + u*w_0*w_1 + u_dot*w_0*x
+
+RUNNING input_1
+
+========================================================================
+[OK] input_1
+------------------------------------------------------------------------
+INPUT:
+  x' = u^2 + cos(u*x)
+OPTIONS:
+  {'parameters': [a, b], 'inputs': [u], 'upper_bound': 10}
+INTRODUCED:
+  count = 2
+  w_0 = cos(u*x)
+  w_1 = sin(u*x)
+OUTPUT:
+  x' = u^2 + w_0
+  w_0' = -u^3*w_1 - u*w_0*w_1 - u_dot*w_1*x
+  w_1' = u^3*w_0 + u*w_0^2 + u_dot*w_0*x
+
+RUNNING input_2
+
+========================================================================
+[OK] input_2
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(u*x)
+OPTIONS:
+  {'parameters': [a, b], 'inputs': [u], 'upper_bound': 10}
+INTRODUCED:
+  count = 1
+  w_0 = e^(u*x)
+OUTPUT:
+  x' = w_0
+  w_0' = u*w_0^2 + u_dot*w_0*x
+
+RUNNING input_3
+
+========================================================================
+[OK] input_3
+------------------------------------------------------------------------
+INPUT:
+  x' = 1/(e^(u*x) + 1)
+OPTIONS:
+  {'parameters': [a, b], 'inputs': [u], 'upper_bound': 10}
+INTRODUCED:
+  count = 2
+  w_0 = e^(u*x)
+  w_1 = 1/(e^(u*x) + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = u*w_0*w_1 + u_dot*w_0*x
+  w_1' = -u*w_0*w_1^3 - u_dot*w_0*w_1^2*x
+
+RUNNING input_4
+
+========================================================================
+[OK] input_4
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(a*u*x)
+OPTIONS:
+  {'parameters': [a, b], 'inputs': [u], 'upper_bound': 10}
+INTRODUCED:
+  count = 2
+  w_0 = cos(a*u*x)
+  w_1 = sin(a*u*x)
+OUTPUT:
+  x' = w_1
+  w_0' = -a*u*w_1^2 - a*u_dot*w_1*x
+  w_1' = a*u*w_0*w_1 + a*u_dot*w_0*x
+
+RUNNING input_5
+
+========================================================================
+[OK] input_5
+------------------------------------------------------------------------
+INPUT:
+  x' = e^(b*u + a*x)
+OPTIONS:
+  {'parameters': [a, b], 'inputs': [u], 'upper_bound': 10}
+INTRODUCED:
+  count = 1
+  w_0 = e^(b*u + a*x)
+OUTPUT:
+  x' = w_0
+  w_0' = b*u_dot*w_0 + a*w_0^2
+
+RUNNING input_6
+
+========================================================================
+[OK] input_6
+------------------------------------------------------------------------
+INPUT:
+  x' = (u + x)^a
+OPTIONS:
+  {'parameters': [a, b], 'inputs': [u], 'upper_bound': 10}
+INTRODUCED:
+  count = 2
+  w_0 = (u + x)^a
+  w_1 = 1/(u + x)
+OUTPUT:
+  x' = w_0
+  w_0' = a*u_dot*w_0*w_1 + a*w_0^2*w_1
+  w_1' = -u_dot*w_1^2 - w_0*w_1^2
+
+RUNNING input_7
+
+========================================================================
+[OK] input_7
+------------------------------------------------------------------------
+INPUT:
+  x' = sin(u*x + v)
+OPTIONS:
+  {'parameters': [a, b], 'inputs': [u, v], 'upper_bound': 10}
+INTRODUCED:
+  count = 2
+  w_0 = cos(u*x + v)
+  w_1 = sin(u*x + v)
+OUTPUT:
+  x' = w_1
+  w_0' = -u*w_1^2 - u_dot*w_1*x - v_dot*w_1
+  w_1' = u*w_0*w_1 + u_dot*w_0*x + v_dot*w_0
+
+RUNNING other_elementary_0
+
+========================================================================
+[OK] other_elementary_0
+------------------------------------------------------------------------
+INPUT:
+  x' = log(x)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10, 'allow_laurent': False}
+INTRODUCED:
+  count = 2
+  w_0 = log(x)
+  w_1 = 1/x
+OUTPUT:
+  x' = w_0
+  w_0' = w_0*w_1
+  w_1' = -w_0*w_1^2
+
+RUNNING other_elementary_1
+
+========================================================================
+[OK] other_elementary_1
+------------------------------------------------------------------------
+INPUT:
+  x' = log(x + 1)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10, 'allow_laurent': False}
+INTRODUCED:
+  count = 2
+  w_0 = log(x + 1)
+  w_1 = 1/(x + 1)
+OUTPUT:
+  x' = w_0
+  w_0' = w_0*w_1
+  w_1' = -w_0*w_1^2
+
+RUNNING other_elementary_2
+
+========================================================================
+[OK] other_elementary_2
+------------------------------------------------------------------------
+INPUT:
+  x' = tan(x)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = tan(x)
+OUTPUT:
+  x' = w_0
+  w_0' = w_0^3 + w_0
+
+RUNNING other_elementary_3
+
+========================================================================
+[OK] other_elementary_3
+------------------------------------------------------------------------
+INPUT:
+  x' = tan(a*x)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10, 'allow_laurent': False}
+INTRODUCED:
+  count = 1
+  w_0 = tan(a*x)
+OUTPUT:
+  x' = w_0
+  w_0' = a*w_0^3 + a*w_0
+
+RUNNING other_elementary_4
+
+========================================================================
+[OK] other_elementary_4
+------------------------------------------------------------------------
+INPUT:
+  x' = sinh(x)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10, 'allow_laurent': False}
+INTRODUCED:
+  count = 2
+  w_0 = cosh(x)
+  w_1 = sinh(x)
+OUTPUT:
+  x' = w_1
+  w_0' = w_1^2
+  w_1' = w_0*w_1
+
+RUNNING other_elementary_5
+
+========================================================================
+[OK] other_elementary_5
+------------------------------------------------------------------------
+INPUT:
+  x' = cosh(x)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10, 'allow_laurent': False}
+INTRODUCED:
+  count = 2
+  w_0 = cosh(x)
+  w_1 = sinh(x)
+OUTPUT:
+  x' = w_0
+  w_0' = w_0*w_1
+  w_1' = w_0^2
+
+RUNNING other_elementary_6
+
+========================================================================
+[OK] other_elementary_6
+------------------------------------------------------------------------
+INPUT:
+  x' = cosh(a*x) + sinh(a*x)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10, 'allow_laurent': False}
+INTRODUCED:
+  count = 2
+  w_0 = cosh(a*x)
+  w_1 = sinh(a*x)
+OUTPUT:
+  x' = w_0 + w_1
+  w_0' = a*w_0*w_1 + a*w_1^2
+  w_1' = a*w_0^2 + a*w_0*w_1
+
+RUNNING other_elementary_7
+
+========================================================================
+[OK] other_elementary_7
+------------------------------------------------------------------------
+INPUT:
+  x' = arctan(x)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10, 'allow_laurent': False}
+INTRODUCED:
+  count = 2
+  w_0 = arctan(x)
+  w_1 = 1/(x^2 + 1)
+OUTPUT:
+  x' = w_0
+  w_0' = w_0*w_1
+  w_1' = -2*w_0*w_1^2*x
+
+RUNNING other_elementary_8
+
+========================================================================
+[OK] other_elementary_8
+------------------------------------------------------------------------
+INPUT:
+  x' = arctan(a*x + b)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10, 'allow_laurent': False}
+INTRODUCED:
+  count = 2
+  w_0 = arctan(a*x + b)
+  w_1 = 1/(a^2*x^2 + 2*a*b*x + b^2 + 1)
+OUTPUT:
+  x' = w_0
+  w_0' = a*w_0*w_1
+  w_1' = -2*a^2*w_0*w_1^2*x - 2*a*b*w_0*w_1^2
+
+RUNNING other_elementary_9
+
+========================================================================
+[OK] other_elementary_9
+------------------------------------------------------------------------
+INPUT:
+  x' = log(e^x + 1)
+OPTIONS:
+  {'parameters': [a, b], 'upper_bound': 10, 'allow_laurent': False}
+INTRODUCED:
+  count = 3
+  w_0 = e^x
+  w_1 = log(e^x + 1)
+  w_2 = 1/(w_0 + 1)
+OUTPUT:
+  x' = w_1
+  w_0' = w_0*w_1
+  w_1' = w_0*w_1*w_2
+  w_2' = -w_0*w_1*w_2^2
+PD polynomialization tests: 162 passed, 0 failed, 162 total.
